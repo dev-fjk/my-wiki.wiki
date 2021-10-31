@@ -36,4 +36,5 @@
 ## 参考リンク
 [Udemyの講座](https://www.udemy.com/course/docker-k/)  
 [Docker イメージ一覧](https://hub.docker.com/search?type=image)
-[仮想化とコンテナの違い](https://www.sbcloud.co.jp/entry/difference-between-container-and-virtual-machine)
+[仮想化とコンテナの違い](https://www.sbcloud.co.jp/entry/difference-between-container-and-virtual-machine)  
+[WSL 2 対応 Docker Desktop for Windowsを使うための手順](https://astherier.com/blog/2020/08/install-docker-desktop-on-windows10-with-wsl2/#)
