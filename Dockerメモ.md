@@ -9,6 +9,11 @@
     - ただしVirtual boxなどの仮想化ソフトウェア上経由でコンテナ操作すれば操作可能
     - Dockerクライアントソフトウェアを使用すればあまり意識する必要なし
 
+## Dockerコマンド一覧 🌮 (docker [コマンド])
+|コマンド  | 説明 | リンク
+|----  |---- |---- 
+|run |新しいコンテナを実行する命令 |[リファレンス](https://docs.docker.jp/engine/reference/commandline/run.html)
+
 
 ## 用語集 📝 
 |用語  | 説明
@@ -36,5 +41,6 @@
 ## 参考リンク
 [Udemyの講座](https://www.udemy.com/course/docker-k/)  
 [Docker イメージ一覧](https://hub.docker.com/search?type=image)
+[コマンドリファレンス](https://docs.docker.jp/engine/reference/commandline/toc.html)
 [仮想化とコンテナの違い](https://www.sbcloud.co.jp/entry/difference-between-container-and-virtual-machine)  
 [WSL 2 対応 Docker Desktop for Windowsを使うための手順](https://astherier.com/blog/2020/08/install-docker-desktop-on-windows10-with-wsl2/#)
