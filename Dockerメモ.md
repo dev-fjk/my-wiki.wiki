@@ -10,9 +10,9 @@
     - Dockerクライアントソフトウェアを使用すればあまり意識する必要なし
 
 ## Dockerコマンド一覧 🌮 (docker [コマンド])
-|コマンド  | 説明 | リンク
-|----  |---- |---- 
-|run |新しいコンテナを実行する命令 |[リファレンス](https://docs.docker.jp/engine/reference/commandline/run.html)
+|コマンド  | 説明 
+|----  |---- 
+|run |新しいコンテナを実行する命令
 
 
 ## 用語集 📝 
