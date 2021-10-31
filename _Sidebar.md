@@ -1,4 +1,4 @@
 - ### Docker[:boat:]
     - [[Dockerメモ]] [:pencil:]()
 - ### チートシート[:dolls:]
-    - [emoji](https://www.webfx.com/tools/emoji-cheat-sheet/)
+    - [絵文字](https://www.webfx.com/tools/emoji-cheat-sheet/)
